@@ -22,7 +22,8 @@ func _ready() -> void:
 	if kosmo_button: kosmo_button.pressed.connect(_on_skin_button_pressed.bind("kosmo", KOSMO_SKIN_COST, kosmo_button))
 		
 	var close_button = $MarginContainer/PanelContainer/VBoxContainer/CloseButton
-	if close_button: close_button.pressed.connect(_on_close_button_pressed)
+	if close_button and not close_button.pressed.is_connected(_on_close_button_pressed):
+		close_button.pressed.connect(_on_close_button_pressed)
 		
 	_init_local_json_storage()
 	_update_buttons_ui()
