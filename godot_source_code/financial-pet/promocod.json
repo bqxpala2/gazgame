@@ -1,0 +1,18 @@
+{
+  "cashback": [
+	{"code": "CASHBACK_MEGA_01", "uses_left": 15},
+	{"code": "CASHBACK_MEGA_02", "uses_left": 15},
+	{"code": "CASHBACK_MEGA_03", "uses_left": 15},
+	{"code": "CASHBACK_MEGA_04", "uses_left": 15}
+  ],
+  "fuel": [
+	{"code": "GAZPROM_FUEL_01", "uses_left": 15},
+	{"code": "GAZPROM_FUEL_02", "uses_left": 15},
+	{"code": "GAZPROM_FUEL_03", "uses_left": 15}
+  ],
+  "plus": [
+	{"code": "GPB_PLUS_001", "uses_left": 15},
+	{"code": "GPB_PLUS_002", "uses_left": 15},
+	{"code": "GPB_PLUS_003", "uses_left": 15}
+  ]
+}
